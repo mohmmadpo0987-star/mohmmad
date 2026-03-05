@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>خدمة التوصيل | لوفينغ هومز</title>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ♿ شريط أدوات إمكانية الوصول -->
+    <div class="accessibility-toolbar" role="toolbar" aria-label="أدوات إمكانية الوصول">
+        <button type="button" class="access-btn" id="largeTextBtn" aria-label="تكبير النص" title="تكبير النص">
+            <i class="fas fa-text-height"></i>
+        </button>
+    </div>
+
+    <!-- شاشة التحميل -->
+    <div class="loading">
+        <div class="loader-wrapper">
+            <span class="loader-text">جاري التحميل...</span>
+            <div class="loader"></div>
+        </div>
+    </div>
+
+    <!-- الهيدر -->
+    <header>
+        <div class="container nav-container">
+            <nav>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="about.html">عن الفندق</a></li>
+                    <li><a href="services.html">الخدمات</a></li>
+                    <li><a href="packages.html">الباقات</a></li>
+                    <li><a href="booking.html">احجز الآن</a></li>
+                    <li><a href="delivery.html" class="active"> التوصيل</a></li>
+                    <li><a href="contact.html">تواصل معنا</a></li>
+                </ul>
+            </nav>
+            <a href="index.html" class="logo">
+                <i class="fas fa-paw"></i> لوفينغ هومز
+            </a>
+            <div class="hamburger" id="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- شريط التواصل السفلي -->
+    <div class="contact-bar">
+        <div class="container contact-bar-content">
+            <a href="tel:+852790160723" class="contact-item">
+                <i class="fas fa-phone-alt"></i>
+                <span>0790160723</span>
+            </a>
+            <div class="contact-divider"></div>
+            <a href="mailto:info@lovinghomes-hk.com" class="contact-item">
+                <i class="fas fa-envelope"></i>
+                <span>info@lovinghomes-hk.com</span>
+            </a>
+            <div class="contact-divider"></div>
+            <a href="https://wa.me/852790160723" target="_blank" class="contact-item whatsapp">
+                <i class="fab fa-whatsapp"></i>
+                <span>واتساب</span>
+            </a>
+        </div>
+    </div>
+
+    <!-- الهيرو -->
+    <section class="main-content" style="margin-top: 72px; padding: 4rem 0; background: linear-gradient(135deg, var(--primary-purple), var(--primary-purple-dark)); color: #fff; text-align: center;">
+        <div class="container">
+            <h1 style="font-size: 2.5rem; margin-bottom: 1rem;">خدمة التوصيل الآمنة</h1>
+            <p style="font-size: 1.1rem; max-width: 500px; margin: 0 auto 1.5rem; opacity: 0.95;">
+                نقل آمن لكلبك من منزلك إلى فندقنا والعكس
+            </p>
+            <a href="#form" class="btn"><i class="fas fa-calendar-check"></i> احجز الآن</a>
+        </div>
+    </section>
+
+    <!-- النموذج -->
+    <section id="form" style="padding: 4rem 0; background: var(--bg-soft);">
+        <div class="container">
+            <div style="background: #fff; border-radius: var(--border-radius-lg); padding: 2rem; max-width: 500px; margin: 0 auto; box-shadow: var(--shadow-md);">
+                <h3 style="text-align: center; color: var(--primary-purple); margin-bottom: 1.5rem;">تفاصيل التوصيل</h3>
+                
+                <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+                    <div style="margin-bottom: 1rem;">
+                        <input type="text" name="name" class="form-control" placeholder="الاسم الكامل *" required style="text-align: center;">
+                    </div>
+                    <div style="margin-bottom: 1rem;">
+                        <input type="tel" name="phone" class="form-control" placeholder="رقم الهاتف *" required style="text-align: center;">
+                    </div>
+                    <div style="margin-bottom: 1rem;">
+                        <input type="text" name="dogName" class="form-control" placeholder="اسم الكلب *" required style="text-align: center;">
+                    </div>
+                    <div style="margin-bottom: 1rem;">
+                        <input type="text" name="pickup" class="form-control" placeholder="عنوان الاستلام *" required style="text-align: center;">
+                    </div>
+                    <div style="margin-bottom: 1rem;">
+                        <input type="text" name="dropoff" class="form-control" placeholder="عنوان التسليم *" required style="text-align: center;">
+                    </div>
+                    <div style="margin-bottom: 1.5rem;">
+                        <input type="date" name="date" class="form-control" required style="text-align: center;">
+                    </div>
+                    <button type="submit" class="btn btn-block" style="background: linear-gradient(135deg, var(--accent-gold), var(--accent-gold-dark));">
+                        <i class="fas fa-paper-plane"></i> إرسال الطلب
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- الفوتر -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 لوفينغ هومز - جميع الحقوق محفوظة</p>
+            <p style="margin-top: 8px;"><i class="fas fa-phone"></i> <a href="tel:+852790160723">0790160723</a></p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

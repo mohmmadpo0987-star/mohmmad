@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الباقات | لوفينغ هومز</title>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="accessibility-toolbar" role="toolbar" aria-label="أدوات إمكانية الوصول">
+        <button type="button" class="access-btn" id="largeTextBtn" aria-label="تكبير النص" title="تكبير النص"><i class="fas fa-text-height"></i></button>
+    </div>
+    <div class="loading"><div class="loader-wrapper"><span class="loader-text">جاري التحميل...</span><div class="loader"></div></div></div>
+    <header>
+        <div class="container nav-container">
+            <nav><ul class="nav-links" id="navLinks">
+                <li><a href="index.html">الرئيسية</a></li>
+                <li><a href="about.html">عن الفندق</a></li>
+                <li><a href="services.html">الخدمات</a></li>
+                <li><a href="packages.html" class="active">الباقات</a></li>
+                <li><a href="booking.html">احجز الآن</a></li>
+                <li><a href="delivery.html"> التوصيل</a></li>
+                <li><a href="contact.html">تواصل معنا</a></li>
+            </ul></nav>
+            <a href="index.html" class="logo"><i class="fas fa-paw"></i> لوفينغ هومز</a>
+            <div class="hamburger" id="hamburger"><i class="fas fa-bars"></i></div>
+        </div>
+    </header>
+    <div class="contact-bar">
+        <div class="container contact-bar-content">
+            <span class="contact-bar-title">✨ تواصل معنا ✨</span>
+            <a href="tel:+852790160723" class="contact-item"><i class="fas fa-phone-alt"></i><span>0790160723</span></a>
+            <div class="contact-divider"></div>
+            <a href="mailto:info@lovinghomes-hk.com" class="contact-item"><i class="fas fa-envelope"></i><span>info@lovinghomes-hk.com</span></a>
+            <div class="contact-divider"></div>
+            <a href="https://wa.me/852790160723" target="_blank" class="contact-item whatsapp"><i class="fab fa-whatsapp"></i><span>واتساب مباشر</span></a>
+        </div>
+    </div>
+    <section id="packages" class="main-content" style="margin-top: 20px; padding: 5rem 0;">
+        <div class="container">
+            <div class="section-title fade-in"><h2>باقات <span class="text-gradient">الإقامة</span></h2><p>اختر الباقة المناسبة لرفيقك، أو صمم باقتك الخاصة</p></div>
+            <div class="packages-grid">
+                <div class="package-card fade-in"><h3>الباقة الكلاسيكية</h3><div class="price">500 HKD / ليلة</div><ul><li><i class="fas fa-check"></i> غرفة مريحة</li><li><i class="fas fa-check"></i> 3 وجبات يومية</li><li><i class="fas fa-check"></i> نزهة قصيرة</li><li><i class="fas fa-check"></i> مراقبة بالكاميرا</li></ul><a href="booking.html" class="btn btn-outline">اختر الباقة</a></div>
+                <div class="package-card featured fade-in floating"><span class="badge">الأكثر طلباً</span><h3>الباقة الملكية</h3><div class="price">850 HKD / ليلة</div><ul><li><i class="fas fa-check"></i> جناح فاخر</li><li><i class="fas fa-check"></i> وجبات عضوية</li><li><i class="fas fa-check"></i> نزهات طويلة</li><li><i class="fas fa-check"></i> تقرير فيديو يومي</li></ul><a href="booking.html" class="btn">اختر الباقة</a></div>
+                <div class="package-card fade-in"><h3>الباقة اليومية</h3><div class="price">250 HKD / يوم</div><ul><li><i class="fas fa-check"></i> رعاية نهارية</li><li><i class="fas fa-check"></i> وجبة خفيفة</li><li><i class="fas fa-check"></i> لعب داخلي</li><li><i class="fas fa-check"></i> تفاعل اجتماعي</li></ul><a href="booking.html" class="btn btn-outline">اختر الباقة</a></div>
+                <div class="package-card fade-in" style="border-style: dashed; border-color: var(--accent-gold); background: linear-gradient(135deg, #fff, var(--secondary-cream-light));"><span class="badge" style="background: linear-gradient(135deg, var(--primary-purple), var(--primary-purple-dark));">🎨 صممها أنت</span><h3>الباقة المتخصصة</h3><div class="price" style="color: var(--primary-purple);">حسب اختيارك</div><ul><li><i class="fas fa-cog"></i> اختر نوع الغرفة</li><li><i class="fas fa-cog"></i> حدد عدد الوجبات</li><li><i class="fas fa-cog"></i> أضف خدمات إضافية</li><li><i class="fas fa-cog"></i> جدول أنشطة مخصص</li></ul><a href="booking.html?package=custom" class="btn btn-outline" style="border-color: var(--primary-purple); color: var(--primary-purple);"><i class="fas fa-sliders-h"></i> خصص باقتك</a></div>
+            </div>
+            <div class="packages-note fade-in" style="margin-top: 3rem; max-width: 700px; margin-left: auto; margin-right: auto;"><i class="fas fa-lightbulb" style="color: var(--accent-gold); margin-left: 8px;"></i><strong>ملاحظة:</strong> في الباقة المتخصصة، يمكنك اختيار الخدمات التي تناسب احتياجات رفيقك تماماً. تواصل معنا أو استخدم نموذج الحجز لتحديد تفاصيل باقتك المخصصة، وسنقوم بإعداد عرض سعر خاص لك.</div>
+        </div>
+    </section>
+    <footer><div class="container"><p>&copy; 2026 لوفينغ هومز - جميع الحقوق محفوظة</p><p style="margin-top: 8px;"><i class="fas fa-phone"></i> للتواصل: <a href="tel:+852790160723">0790160723</a></p></div></footer>
+    <script src="script.js"></script>
+</body>
+</html>

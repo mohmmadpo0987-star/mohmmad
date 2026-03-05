@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>احجز الآن | لوفينغ هومز</title>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="accessibility-toolbar" role="toolbar" aria-label="أدوات إمكانية الوصول">
+        <button type="button" class="access-btn" id="largeTextBtn" aria-label="تكبير النص" title="تكبير النص"><i class="fas fa-text-height"></i></button>
+    </div>
+    <div class="loading"><div class="loader-wrapper"><span class="loader-text">جاري التحميل...</span><div class="loader"></div></div></div>
+    <header>
+        <div class="container nav-container">
+            <nav><ul class="nav-links" id="navLinks">
+                <li><a href="index.html">الرئيسية</a></li>
+                <li><a href="about.html">عن الفندق</a></li>
+                <li><a href="services.html">الخدمات</a></li>
+                <li><a href="packages.html">الباقات</a></li>
+                <li><a href="booking.html" class="active">احجز الآن</a></li>
+                <li><a href="delivery.html"> التوصيل</a></li>
+                <li><a href="contact.html">تواصل معنا</a></li>
+            </ul></nav>
+            <a href="index.html" class="logo"><i class="fas fa-paw"></i> لوفينغ هومز</a>
+            <div class="hamburger" id="hamburger"><i class="fas fa-bars"></i></div>
+        </div>
+    </header>
+    <div class="contact-bar">
+        <div class="container contact-bar-content">
+            <span class="contact-bar-title">✨ تواصل معنا ✨</span>
+            <a href="tel:+852790160723" class="contact-item"><i class="fas fa-phone-alt"></i><span>0790160723</span></a>
+            <div class="contact-divider"></div>
+            <a href="mailto:info@lovinghomes-hk.com" class="contact-item"><i class="fas fa-envelope"></i><span>info@lovinghomes-hk.com</span></a>
+            <div class="contact-divider"></div>
+            <a href="https://wa.me/852790160723" target="_blank" class="contact-item whatsapp"><i class="fab fa-whatsapp"></i><span>واتساب مباشر</span></a>
+        </div>
+    </div>
+    <section id="booking" class="main-content" style="margin-top: 20px; padding: 5rem 0;">
+        <div class="container">
+            <div class="section-title fade-in"><h2>احجز <span class="text-gradient">إقامة فاخرة</span></h2><p>املأ النموذج وسنؤكد الحجز خلال 24 ساعة</p></div>
+            <div class="booking-wrapper fade-in">
+                <div class="booking-image"><img src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?w=800&q=80" alt="كلب في الفندق"></div>
+                <div class="booking-form-container">
+                    <form id="bookingForm">
+                        <h3>تفاصيل الحجز</h3>
+                        <div class="form-row">
+                            <div class="form-group"><label for="name">اسم المالك *</label><div class="input-icon-wrapper"><input type="text" id="name" class="form-control" placeholder="الاسم الكامل" required><i class="fas fa-user"></i></div></div>
+                            <div class="form-group"><label for="phone">رقم الهاتف *</label><div class="input-icon-wrapper"><input type="tel" id="phone" class="form-control" placeholder="05xxxxxxxx" required><i class="fas fa-phone"></i></div></div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group"><label for="email">البريد الإلكتروني *</label><div class="input-icon-wrapper"><input type="email" id="email" class="form-control" placeholder="example@mail.com" required><i class="fas fa-envelope"></i></div></div>
+                            <div class="form-group"><label for="dogName">اسم الكلب *</label><div class="input-icon-wrapper"><input type="text" id="dogName" class="form-control" placeholder="اسم رفيقك" required><i class="fas fa-paw"></i></div></div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group"><label for="dogBreed">سلالة الكلب</label><input type="text" id="dogBreed" class="form-control" placeholder="مثال: جولدن ريتريفر"></div>
+                            <div class="form-group"><label for="dogAge">عمر الكلب</label><select id="dogAge" class="form-control"><option value="" disabled selected>اختر العمر</option><option value="puppy">جرو (أقل من سنة)</option><option value="adult">بالغ (1-7 سنوات)</option><option value="senior">مسن (8+ سنوات)</option></select></div>
+                        </div>
+                        <div class="form-group"><label for="package">نوع الباقة *</label><select id="package" class="form-control" required><option value="" disabled selected>اختر الباقة</option><option value="classic">الباقة الكلاسيكية - 500 HKD / ليلة</option><option value="premium">الباقة الملكية ⭐ - 850 HKD / ليلة</option><option value="daily">الباقة اليومية - 250 HKD / يوم</option><option value="custom">🎨 الباقة المتخصصة - صممها أنت (سعر مخصص)</option></select></div>
+                        <div class="form-row">
+                            <div class="form-group"><label for="checkIn">تاريخ الوصول *</label><div class="input-icon-wrapper"><input type="date" id="checkIn" class="form-control" required><i class="fas fa-calendar-alt"></i></div></div>
+                            <div class="form-group"><label for="checkOut">تاريخ المغادرة *</label><div class="input-icon-wrapper"><input type="date" id="checkOut" class="form-control" required><i class="fas fa-calendar-check"></i></div></div>
+                        </div>
+                        <div class="form-group"><label for="notes">ملاحظات إضافية</label><textarea id="notes" class="form-control" rows="3" placeholder="أي معلومات مهمة عن رفيقك (حساسية، أدوية، تفضيلات طعام، سلوك خاص...)"></textarea></div>
+                        <div class="form-group" style="margin-top: 1rem;"><label style="display: flex; align-items: flex-start; gap: 10px; cursor: pointer;"><input type="checkbox" id="agreeTerms" required style="width: 18px; height: 18px; margin-top: 3px; accent-color: var(--accent-gold);"><span style="font-size: 0.9rem; color: var(--text-medium);">أوافق على <a href="#" style="color: var(--primary-purple); font-weight: 600;">شروط وأحكام</a> لوفينغ هومز وسياسة الخصوصية</span></label></div>
+                        <button type="submit" id="submitBtn" class="btn btn-block" style="margin-top: 1.5rem;"><span>إرسال طلب الحجز</span><i class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+    <footer><div class="container"><p>&copy; 2026 لوفينغ هومز - جميع الحقوق محفوظة</p><p style="margin-top: 8px;"><i class="fas fa-phone"></i> للتواصل: <a href="tel:+852790160723">0790160723</a></p></div></footer>
+    <script src="script.js"></script>
+</body>
+</html>

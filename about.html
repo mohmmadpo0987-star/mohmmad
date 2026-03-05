@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>عن لوفينغ هومز</title>
+    <!-- ✅ تم تغيير الخط إلى تجوال وإصلاح الروابط -->
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ♿ شريط أدوات إمكانية الوصول (زر تكبير الخط فقط) -->
+    <div class="accessibility-toolbar" role="toolbar" aria-label="أدوات إمكانية الوصول">
+        <button type="button" class="access-btn" id="largeTextBtn" aria-label="تكبير النص" title="تكبير النص">
+            <i class="fas fa-text-height"></i>
+        </button>
+    </div>
+
+    <div class="loading">
+        <div class="loader-wrapper">
+            <span class="loader-text">جاري التحميل...</span>
+            <div class="loader"></div>
+        </div>
+    </div>
+
+    <header>
+        <div class="container nav-container">
+            <nav>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="about.html" class="active">عن الفندق</a></li>
+                    <li><a href="services.html">الخدمات</a></li>
+                    <li><a href="packages.html">الباقات</a></li>
+                    <li><a href="booking.html">احجز الآن</a></li>
+                    <li><a href="delivery.html"> التوصيل</a></li>
+                    <li><a href="contact.html">تواصل معنا</a></li>
+                </ul>
+            </nav>
+            <a href="index.html" class="logo">
+                <i class="fas fa-paw"></i> لوفينغ هومز
+            </a>
+            <div class="hamburger" id="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <div class="contact-bar">
+        <div class="container contact-bar-content">
+            <span class="contact-bar-title">✨ تواصل معنا ✨</span>
+            <a href="tel:+852790160723" class="contact-item">
+                <i class="fas fa-phone-alt"></i>
+                <span>0790160723</span>
+            </a>
+            <div class="contact-divider"></div>
+            <a href="mailto:info@lovinghomes-hk.com" class="contact-item">
+                <i class="fas fa-envelope"></i>
+                <span>info@lovinghomes-hk.com</span>
+            </a>
+            <div class="contact-divider"></div>
+            <a href="https://wa.me/852790160723" target="_blank" class="contact-item whatsapp">
+                <i class="fab fa-whatsapp"></i>
+                <span>واتساب مباشر</span>
+            </a>
+        </div>
+    </div>
+
+    <section id="about" class="main-content" style="margin-top: 20px; padding: 5rem 0;">
+        <div class="container">
+            <div class="section-title fade-in">
+                <h2>عن <span class="text-gradient">لوفينغ هومز</span></h2>
+                <p>نؤمن أن رفيقك الوفي يستحق الأفضل</p>
+            </div>
+            <div class="about-grid">
+                <div class="about-text">
+                    <h3 class="fade-in"><i class="fas fa-eye"></i> رؤيتنا</h3>
+                    <p class="fade-in">
+                        في لوفينغ هومز، نؤمن بأن الكلب ليس مجرد حيوان أليف، بل هو فرد من أفراد العائلة يستحق الحب والاهتمام والرعاية المتكاملة. 
+                        رؤيتنا هي إنشاء بيئة استثنائية تجمع بين الفخامة والراحة والأمان، حيث يشعر رفيقك الوفي بأنه في منزله الثاني. 
+                        نسعى لأن نكون الوجهة الأولى لرعاية الحيوانات الأليفة في المنطقة، من خلال معايير عالمية وقلب مليء بالعطاء.
+                    </p>
+                    
+                    <h3 class="fade-in"><i class="fas fa-bullseye"></i> مهمتنا</h3>
+                    <p class="fade-in">
+                        مهمتنا توفير إقامة آمنة ومريحة ومليئة بالحب لكل كلب نعتني به. 
+                        نقدم رعاية يومية مخصصة تشمل: وجبات صحية متوازنة، جلسات لعب وتمارين منتظمة، ومتابعة صحية مستمرة. 
+                        نولي اهتماماً خاصاً بالحالة النفسية والعاطفية للكلاب، من خلال تفاعل إيجابي مع فريقنا المدرب، وبرامج تحفيزية تعزز من سعادتهم ورفاهيتهم.
+                    </p>
+                    
+                    <h3 class="fade-in"><i class="fas fa-star"></i> لماذا تختار لوفينغ هومز؟</h3>
+                    <ul class="fade-in">
+                        <li><i class="fas fa-check-circle"></i> فريق بيطري متخصص متواجد على مدار الساعة 24/7 للطوارئ والرعاية الوقائية</li>
+                        <li><i class="fas fa-check-circle"></i> مساحات داخلية وخارجية واسعة، مُكيفة ومعقمة يومياً وفق أعلى معايير النظافة</li>
+                        <li><i class="fas fa-check-circle"></i> برامج ترفيهية يومية متنوعة: ألعاب تفاعلية، جلسات تدريب، ونزهات آمنة</li>
+                        <li><i class="fas fa-check-circle"></i> تحديثات يومية عبر الواتساب مع صور وفيديوهات حصرية لطمأنتك على رفيقك</li>
+                        <li><i class="fas fa-check-circle"></i> قوائم طعام مخصصة حسب احتياجات كل كلب (حساسية، نظام غذائي)</li>
+                        <li><i class="fas fa-check-circle"></i> عزل صحي فردي للكلاب عند الحاجة لمنع انتقال العدوى</li>
+                        <li><i class="fas fa-check-circle"></i> شهادات تدريب معتمدة لفريق الرعاية في سلوك الحيوانات والتعامل الآمن</li>
+                    </ul>
+
+                    <!-- ✅ أزرار الدعوة للإجراء -->
+                    <div style="display: flex; gap: 1rem; flex-wrap: wrap; margin-top: 20px;">
+                        <a href="contact.html" class="btn fade-in">
+                            <i class="fas fa-envelope"></i> تواصل معنا
+                        </a>
+                        <!-- ✅ زر خدمة التوصيل -->
+                        <a href="delivery.html" class="btn btn-outline fade-in" style="animation-delay: 0.1s;">
+                            <i class="fas fa-truck"></i> خدمة التوصيل
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- قسم المعرض للصور -->
+                <div class="about-image fade-in">
+                    <div class="gallery-container">
+                        <div class="gallery-item gallery-main">
+                            <img src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?w=800&q=80" alt="كلاب تلعب في لوفينغ هومز">
+                        </div>
+                        <div class="gallery-item gallery-sub">
+                            <img src="https://images.unsplash.com/photo-1587300003388-59208cc962cb?w=800&q=80" alt="رعاية واهتمام بالكلاب">
+                        </div>
+                        <div class="gallery-item gallery-sub">
+                            <img src="https://images.unsplash.com/photo-1530281700549-e82e7bf110d6?w=800&q=80" alt="بيئة مريحة وآمنة">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 لوفينغ هومز - جميع الحقوق محفوظة</p>
+            <p style="margin-top: 8px;"><i class="fas fa-phone"></i> للتواصل: <a href="tel:+852790160723">0790160723</a></p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
